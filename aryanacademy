@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aryan Central Academy</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family:Arial, sans-serif;
+      background:#fff5f5;
+      color:#333;
+    }
+
+    header{
+      background:#b30000;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    header h1{
+      margin:0;
+      font-size:36px;
+    }
+
+    header p{
+      margin:8px 0 0;
+      font-size:18px;
+    }
+
+    nav{
+      background:#d40000;
+      text-align:center;
+      padding:12px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 18px;
+      font-weight:bold;
+    }
+
+    .hero img{
+      width:100%;
+      height:500px;
+      object-fit:cover;
+    }
+
+    .welcome{
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    .welcome h2{
+      color:#b30000;
+      font-size:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 24px;
+      background:#b30000;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+      font-weight:bold;
+    }
+
+    .gallery{
+      padding:40px 20px;
+      text-align:center;
+    }
+
+    .gallery h2{
+      color:#b30000;
+    }
+
+    .gallery-container{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+    }
+
+    .gallery-container img{
+      width:280px;
+      height:180px;
+      object-fit:cover;
+      border-radius:10px;
+      box-shadow:0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .contact{
+      background:white;
+      margin:30px auto;
+      max-width:700px;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+
+    .contact h2{
+      color:#b30000;
+    }
+
+    .contact p{
+      font-size:18px;
+      margin:12px 0;
+    }
+
+    .contact a{
+      color:#b30000;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    footer{
+      background:#b30000;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Aryan Central Academy</h1>
+  <p>Pindahara, Bansdih, Ballia</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFq95WWBdpvbfxw00hqTt32Ke8u_c7hDXBGGXQ8RLuiLkoKWmp6Exb0AI2GPRF_BRoeUi9XZ2sf89JsWKrIeW93tXeQ_qHXyZJzmC4SgjWuxYpDCYJsiMvLQ4ZylHpYXDNjbLA=s1360-w1360-h1020-rw" alt="Aryan Central Academy School Front">
+</section>
+
+<section class="welcome">
+  <h2>Welcome to Aryan Central Academy</h2>
+  <p>
+    Aryan Central Academy provides quality education, discipline,
+    and modern learning to help students build a brighter future.
+  </p>
+
+  <a class="btn" href="https://share.google/JFzYcce0hkbmAISby" target="_blank">
+    View School Location
+  </a>
+</section>
+
+<section class="gallery" id="gallery">
+  <h2>School Gallery</h2>
+  <div class="gallery-container">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFQUv6GJ2H1tQ37wu3sf141jxbo7ARhj4SUE_c09YJFxCA3OVyCwnXD0d0dahs00bCTWW4PJKgGDEM_g3RLmhJybHP3JYYylbfgIKC_RgpwJEdE7lbtAM688vwN3xRHI_BaQmNjyQ=s1360-w1360-h1020-rw" alt="School Building">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHk2lJhsiS1Jtalk-WcN8FZBZog5n2NkB5j35b3BhX-nD-9ZLV-bHuz6hO1bwKme7-mBql9s1rZvsHlmr8cLJEcyySEa1NuV9lrrzhpOjSdD8KJaaWwoBth0DW4KuDEYkBJdI4=s1360-w1360-h1020-rw" alt="Classroom">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAH4D2QwJWuas7RrWfxhpXJVqQGQDorTUubP06eYfiKJ6Y7xFHiZLnv2z6zEgYVF8SgTdG5ilpJSCkcFgYr0QrOMIP5HerkhScVWSY5Fd_xVh8sH-og8cJr8pSqn8-asC-yhII1a=s1360-w1360-h1020-rw" alt=" school event ">
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Phone:</strong> <a href="tel:7887022106">7887022106</a></p>
+  <p><strong>WhatsApp:</strong> <a href="https://wa.me/917887022106" target="_blank">7887022106</a></p>
+  <p><strong>Email:</strong> <a href="mailto:anshkvt@gmail.com">anshkvt@gmail.com</a></p>
+  <p><strong>Address:</strong> Pindahara, Bansdih, Ballia</p>
+</section>
+
+<footer>
+  <p>© 2026 Aryan Central Academy | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
